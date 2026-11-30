@@ -7,6 +7,12 @@
 > Controlled Evaluation on PIE"), which come from the matched comparison in
 > `~/Developer/pedestrian-intention-temporal-validity/experiments/02_model_comparison/`.
 > Current state: "Current status" in `CLAUDE.md` at the repository root.
+>
+> **Update (2026-11-30).** The paper was accepted for publication in MDPI *Vehicles* under the
+> title "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+> Sampling Bias, and Controlled Evaluation". The note above describes the version under review.
+> The accepted paper and its public code (<https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>)
+> are the reference; see "Current status" in the root `README.md`.
 
 One place that pulls together **every model we trained** across the four families
 (BiLSTM · Transformer · GRU · vanilla RNN) on the clean PIE crossing-intention protocol —

@@ -7,6 +7,12 @@
 > peer review (MDPI manuscript 4601011, "Temporal Validity and Sampling Bias in Pedestrian
 > Crossing Prediction: A Multi-Dataset Audit with Controlled Evaluation on PIE"). Current
 > state: "Current status" in `CLAUDE.md` at the repository root.
+>
+> **Update (2026-11-30).** The paper was accepted for publication in MDPI *Vehicles* under the
+> title "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+> Sampling Bias, and Controlled Evaluation". The note above describes the version under review.
+> The accepted paper and its public code (<https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>)
+> are the reference; see "Current status" in the root `README.md`.
 
 **Goal (user directive, 2026-07-19):** train + validate on the **full PIE** dataset, use **PSI 2.0
 (2023)** as an external **test** set, for observation windows **16, 32, 64**. Start with the

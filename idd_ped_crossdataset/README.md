@@ -8,6 +8,12 @@
 > of the 7,318 windows anchored on the earlier of `crossing_point` and the first crossing
 > frame. The zero-shot transfer and the from-scratch replication in this folder are not in the
 > manuscript. Current state: "Current status" in `CLAUDE.md` at the repository root.
+>
+> **Update (2026-11-30).** The paper was accepted for publication in MDPI *Vehicles* under the
+> title "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+> Sampling Bias, and Controlled Evaluation". The note above describes the version under review.
+> The accepted paper and its public code (<https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>)
+> are the reference; see "Current status" in the root `README.md`.
 
 **Isolated experiment folder.** Nothing outside `idd_ped_crossdataset/` is written, modified,
 renamed, or deleted by anything in here. Existing project code (the unified engine, the model

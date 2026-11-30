@@ -9,6 +9,12 @@
 > survive the matched comparison: on the event-anchored data the vanilla RNN's F1 is
 > significantly above the BiLSTM's (Δ 0.0320) and the GRU's (Δ 0.0185) after Holm correction.
 > Current state: "Current status" in `CLAUDE.md` at the repository root.
+>
+> **Update (2026-11-30).** The paper was accepted for publication in MDPI *Vehicles* under the
+> title "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+> Sampling Bias, and Controlled Evaluation". The note above describes the version under review.
+> The accepted paper and its public code (<https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>)
+> are the reference; see "Current status" in the root `README.md`.
 
 The supervisor's rule: **F1 first, then accuracy, then AUC.** This folder re-optimizes
 both the BiLSTM and the Transformer for that hierarchy — threshold tuning, F1-based

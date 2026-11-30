@@ -9,6 +9,12 @@
 > the OW64 vanilla-RNN drop rests on an ensemble scoring below its own seed mean. The PSI 2.0
 > cross-test under `psi_crosstest/` was abandoned. Current state: "Current status" in
 > `CLAUDE.md` at the repository root.
+>
+> **Update (2026-11-30).** The paper was accepted for publication in MDPI *Vehicles* under the
+> title "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+> Sampling Bias, and Controlled Evaluation". The note above describes the version under review.
+> The accepted paper and its public code (<https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>)
+> are the reference; see "Current status" in the root `README.md`.
 
 **Supervisor directive (2026-07-19):** try observation windows **32 and 64** on all four model
 families, evaluating only the **F1-optimised** version of each family.

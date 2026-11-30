@@ -7,6 +7,12 @@
 > Controlled Evaluation on PIE"). The hidden-128 BiLSTM headline (AUC 0.932 ± 0.011), the
 > attention and window/TTE ablations, LOSO, latency and the baseline-comparison table do not
 > appear in it. Current state: "Current status" in `CLAUDE.md` at the repository root.
+>
+> **Update (2026-11-30).** The paper was accepted for publication in MDPI *Vehicles* under the
+> title "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+> Sampling Bias, and Controlled Evaluation". The note above describes the version under review.
+> The accepted paper and its public code (<https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>)
+> are the reference; see "Current status" in the root `README.md`.
 
 Everything here fixes issues a journal reviewer would raise *before* submission.
 It is **separate from the original thesis pipeline** in `pipeline/` (numbered scripts

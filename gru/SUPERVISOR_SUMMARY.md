@@ -11,6 +11,12 @@
 > but the RNN ties it" reflects an arm-set asymmetry (this study never trained an AUC-selected
 > large model), not a cell effect. The latency and LOSO results here are not in the
 > manuscript. Current state: "Current status" in `CLAUDE.md` at the repository root.
+>
+> **Update (2026-11-30).** The paper was accepted for publication in MDPI *Vehicles* under the
+> title "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+> Sampling Bias, and Controlled Evaluation". The note above describes the version under review.
+> The accepted paper and its public code (<https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>)
+> are the reference; see "Current status" in the root `README.md`.
 
 **Student:** Arif
 **Date:** 2026-07-14

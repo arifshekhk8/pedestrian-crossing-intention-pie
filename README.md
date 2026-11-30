@@ -7,40 +7,54 @@ plus the ego-vehicle's speed, on the
 numbered pipeline, four model-family studies, the cross-dataset work and a live
 YOLO26 + ByteTrack demo.
 
-The paper that came out of this work is now under peer review, and **its conclusions
-differ from several that the studies in this tree first reached**. Read the next two
+The paper that came out of this work was **accepted for publication in MDPI *Vehicles* on
+30 November 2026**, and **its conclusions differ from several that the studies in this tree
+first reached**. Read the next two
 sections before quoting anything from the folders below.
 
 This is a research pipeline, not an application. There is no build system and no test
 suite; the code runs as numbered scripts executed in order.
 
-## Current status (2026-11-12)
+## Current status (2026-11-30)
 
 | | |
 |---|---|
-| Paper | *Temporal Validity and Sampling Bias in Pedestrian Crossing Prediction: A Multi-Dataset Audit with Controlled Evaluation on PIE* |
-| Authors | Md. Arif Shekh, Nusrath Tabassum, Md Abdus Samad Kamal, Kou Yamada |
-| Manuscript | MDPI 4601011. Submitted to *Multimodal Technologies and Interaction* (September 2026); the peer-review export is named `vehicles-4601011` (MDPI *Vehicles*) |
-| Version under review | compiled 2026-10-21, 20 pages, 32 references |
-| Stage | first-round reviewer comments received; the revision is worked in a separate folder, `vehicles-4601011-revision` |
+| Paper | *Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity, Sampling Bias, and Controlled Evaluation* |
+| Authors | Md. Arif Shekh, Nusrath Tabassum (corresponding), Md Abdus Samad Kamal, Kou Yamada |
+| Journal | MDPI *Vehicles*, manuscript `vehicles-4601011`. Submitted to *Multimodal Technologies and Interaction* in September 2026 and transferred to *Vehicles* on 21 October 2026 |
+| Stage | **Accepted for publication on 30 November 2026** after one round of major revision (decision 12 November, revised version resubmitted 27 November). MDPI's editing and proofs come next; the DOI will follow on publication |
+| Title history | The version under review was titled "Temporal Validity and Sampling Bias in Pedestrian Crossing Prediction: A Multi-Dataset Audit with Controlled Evaluation on PIE". The title was changed twice during the revision (no acronyms, at the editor's request; then the driver-assistance framing) |
+| Code and data | Public: <https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>, cited in the paper's Data Availability Statement. It includes the analyses added during peer review |
 | Thesis | BCSE final report and defence deck built from the manuscript (October 2026) |
 
 The manuscript is written on Overleaf and is **not** in this repository. The code and the
-machine-written results behind every number in it are in a separate repository,
-`pedestrian-intention-temporal-validity`. The drafts under
+machine-written results behind every number in it are in the public repository
+`pedestrian-crossing-temporal-validity` (built from the private development repository
+`pedestrian-intention-temporal-validity`). The drafts under
 `paper_and_artifacts/Journal_writing/` are earlier versions with a different argument.
 
 ## Start here
 
 | If you want | Read |
 |---|---|
-| The code and numbers behind the paper | the `pedestrian-intention-temporal-validity` repository (`README.md`, `docs/CONTRIBUTIONS.md`, `docs/LIMITATIONS.md`) |
+| The code and numbers behind the paper | the public [`pedestrian-crossing-temporal-validity`](https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity) repository (its `README.md` maps every result to a file) |
 | What is current and what is superseded in this tree | [`CLAUDE.md`](CLAUDE.md), "Current status" |
 | The chronological record of every run | [`pipeline/PROGRESS_LOG.md`](pipeline/PROGRESS_LOG.md) |
 | What each script does and produces | [`pipeline/CODE_STATE.md`](pipeline/CODE_STATE.md) |
 | The pre-audit results table for this tree | [`journal_prep/Analysis/model_comparison.md`](journal_prep/Analysis/model_comparison.md) |
 
-## What the manuscript under review reports
+## What the paper reports
+
+This section summarises the version that went to peer review (21 October 2026). The revision
+kept these findings and added four checks: a stricter bin-matched timing control, a comparison
+of both protocols on the same pedestrians, four further observation lengths and prediction
+horizons, and confidence intervals with smallest detectable differences. These checks qualify
+points 3 and 4 below. The size of the speed effect depends strongly on how the windows are built
+and on the horizon; under the bin-matched control part of the AUC benefit returns for three of
+the four models. No architecture is consistently superior across the evaluated settings. The
+detector-based demonstration was removed from the paper. For the final numbers, read the
+published paper and the public repository.
+
 
 All model training and evaluation is on PIE: train set01/02/04, validation set05/06, test
 set03. Five seeds (42, 0, 1, 2, 3), pedestrian-clustered bootstrap with 10,000
@@ -204,8 +218,9 @@ annotation table, then `02_build_sequences.py` for the legacy windows or
 
 Experimental work in this tree stopped in August 2026. The September audit, the rewritten
 manuscript and the experiments behind it live in the `pedestrian-intention-temporal-validity`
-repository. The manuscript is under peer review (see "Current status" at the top); the
-first-round reviewer comments have been received and the revision is worked in a separate
-folder, `vehicles-4601011-revision`, which also holds the paper's drafts, figure generators
-and number-checking script that used to sit at this repository's root.
+repository; the public, reviewed version of that code is `pedestrian-crossing-temporal-validity`.
+The paper was accepted in *Vehicles* on 30 November 2026 (see "Current status" at the top). The
+revision was worked in a separate local folder, `vehicles-4601011-revision`, which also holds the
+paper's drafts, figure generators and number-checking script that used to sit at this
+repository's root.
 `pipeline/PROGRESS_LOG.md` carries the full chronological record.

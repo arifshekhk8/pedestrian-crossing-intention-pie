@@ -359,3 +359,13 @@ the August manuscript. Code and results: `~/Developer/pedestrian-intention-tempo
   `Untitled document.docx`. Nothing was deleted and nothing tracked by git was moved. The
   full from → to list is in that folder's `LOG.md`.
 
+- **Revision resubmitted (2026-11-27).** The major revision (decision of 2026-11-12) was
+  answered with four new analyses (bin-matched timing control, common pedestrian cohort,
+  window and horizon sensitivity, confidence intervals and detectable differences), a
+  rewritten Methods section, the detector demo removed and a public reproduction repository,
+  `arifshekhk8/pedestrian-crossing-temporal-validity`.
+- **Accepted for publication in *Vehicles* (2026-11-30).** Title: "Pedestrian Crossing
+  Prediction for Driver-Assistance Systems: Temporal Validity, Sampling Bias, and Controlled
+  Evaluation" (Md. Arif Shekh, Nusrath Tabassum, Md Abdus Samad Kamal, Kou Yamada). MDPI's
+  editing and proofs come next; the DOI follows on publication. `README.md`, `CLAUDE.md` and
+  the dated status notes in the study folders were updated the same day.

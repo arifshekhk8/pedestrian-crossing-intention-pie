@@ -8,6 +8,12 @@
 > JAAD four-family comparison is not in the manuscript. All 20 runs sit at chance (AUC
 > 0.494–0.520), so it is a null result, not evidence that the families tie. Current state:
 > "Current status" in `CLAUDE.md` at the repository root.
+>
+> **Update (2026-11-30).** The paper was accepted for publication in MDPI *Vehicles* under the
+> title "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+> Sampling Bias, and Controlled Evaluation". The note above describes the version under review.
+> The accepted paper and its public code (<https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>)
+> are the reference; see "Current status" in the root `README.md`.
 
 **Goal (2026-07-21).** Strengthen the MTI paper by showing our findings generalize
 beyond PIE — a **zero-shot cross-dataset test** (train on PIE, test on a second dataset

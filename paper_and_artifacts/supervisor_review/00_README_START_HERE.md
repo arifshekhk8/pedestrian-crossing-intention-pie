@@ -16,6 +16,12 @@
 > manuscript 4601011, "Temporal Validity and Sampling Bias in Pedestrian Crossing Prediction:
 > A Multi-Dataset Audit with Controlled Evaluation on PIE"). Do not quote either set. Current
 > state: "Current status" in `CLAUDE.md` at the repository root.
+>
+> **Update (2026-11-30).** The paper was accepted for publication in MDPI *Vehicles* under the
+> title "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+> Sampling Bias, and Controlled Evaluation". The note above describes the version under review.
+> The accepted paper and its public code (<https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>)
+> are the reference; see "Current status" in the root `README.md`.
 
 **Student:** Arif
 **Date:** 2026-06-16 (snapshot — see banner above)

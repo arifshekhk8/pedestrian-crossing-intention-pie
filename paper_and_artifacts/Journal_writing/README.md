@@ -9,6 +9,12 @@
 > exports. Treat `submission/`, `Overleaf_package/` and `MDPI_Article_Template/` as read-only
 > history. Check any figure generator or drawio source here against the current export before
 > reusing it. Current state: "Current status" in `CLAUDE.md` at the repository root.
+>
+> **Update (2026-11-30).** The paper was accepted for publication in MDPI *Vehicles* under the
+> title "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+> Sampling Bias, and Controlled Evaluation". The note above describes the version under review.
+> The accepted paper and its public code (<https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>)
+> are the reference; see "Current status" in the root `README.md`.
 
 > **✅ UPDATE 2026-07-26 — the manuscript is finished apart from front matter.**
 > All seven sections (Abstract, Introduction, Related Work, Materials and Methods,

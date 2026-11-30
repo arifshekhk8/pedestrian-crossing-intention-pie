@@ -15,10 +15,10 @@ author's own record.
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Current status (2026-11-12) — read this first
+## Current status (2026-11-30) — read this first
 
-**The paper is under peer review, and this tree is the archive it grew out of, not where
-it is written.** Everything below this section describes the project as it stood on
+**The paper was accepted for publication in MDPI *Vehicles* on 30 November 2026, and this
+tree is the archive it grew out of, not where it was written.** Everything below this section describes the project as it stood on
 2026-08-26, before an independent audit changed the paper's conclusions.
 
 - **Manuscript.** "Temporal Validity and Sampling Bias in Pedestrian Crossing Prediction:
@@ -27,7 +27,11 @@ it is written.** Everything below this section describes the project as it stood
   *Multimodal Technologies and Interaction* in September 2026 (exports named
   `mti-4601011`); the peer-review export is named `vehicles-4601011`, i.e. MDPI *Vehicles*.
   The version under review was compiled 2026-10-21 (20 pages, 32 references).
-  **First-round reviewer comments were received by 2026-11-12.**
+  **First-round reviewer comments were received by 2026-11-12** (major revision). The
+  revised version was resubmitted on 2026-11-27 and **accepted on 2026-11-30**. Published
+  title: "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+  Sampling Bias, and Controlled Evaluation". MDPI's editing and proofs come next; the DOI
+  follows on publication.
 - **Where the manuscript lives.** On Overleaf, shared with the supervisor. It reaches this
   machine as zip exports. Ask which export is current before editing anything. No
   manuscript file in this tree is the submitted paper: `submission/main.tex`,
@@ -37,12 +41,19 @@ it is written.** Everything below this section describes the project as it stood
   `final_paper/`, `overleaf_upload/`, `source_papers/`, `verify_manuscript.py`), were
   moved to the revision workspace on 2026-11-12.
 - **Where the numbers live.** `~/Developer/pedestrian-intention-temporal-validity`
-  (GitHub `arifshekhk8/pedestrian-intention-temporal-validity`): `results/`,
-  `experiments/02_model_comparison/`, and `docs/CONTRIBUTIONS.md` / `LIMITATIONS.md`. Every
-  number in the manuscript comes from there, not from this tree's docs.
+  (GitHub `arifshekhk8/pedestrian-intention-temporal-validity`, private since 2026-11-19):
+  `results/`, `experiments/02_model_comparison/`, and `docs/CONTRIBUTIONS.md` /
+  `LIMITATIONS.md`. The public repository cited in the paper,
+  `arifshekhk8/pedestrian-crossing-temporal-validity`, holds that code plus the analyses
+  added during peer review. Every number in the manuscript comes from these, not from this
+  tree's docs.
 
-**What the manuscript under review claims** (PIE test set03, five seeds 42/0/1/2/3,
-10,000 pedestrian-clustered bootstrap replicates, Holm correction):
+**What the manuscript under review claimed** (PIE test set03, five seeds 42/0/1/2/3,
+10,000 pedestrian-clustered bootstrap replicates, Holm correction). The accepted version keeps
+these findings and qualifies 3 and 4 after the revision's extra checks: the size of the speed
+effect depends on window construction and horizon, and no architecture is consistently superior
+across the evaluated settings. Never write that speed has no effect or that the architecture
+differences vanish.
 
 1. *Frame-level audit.* Track-end windows contain crossing frames in 67.9% (PIE), 93.0%
    (JAAD) and 81.3% (IDD-PeD) of positive samples. Anchoring on `crossing_point` gives 0 of
@@ -83,7 +94,7 @@ are unchanged and still correct for running anything in this tree. The dated stu
 (`PLAN.md`, `PROGRESS_LOG.md`, generated reports) are kept as written; the READMEs and
 supervisor summaries carry a status note pointing back here.
 
-**Peer-review work happens in `~/Developer/vehicles-4601011-revision`**, not here. That
+**Peer-review work happened in `~/Developer/vehicles-4601011-revision`** (local only), not here; the proof stage continues there. That
 folder holds the version under review (read-only), the working copy, the reviewer
 comments, the response letter, the per-comment tracker (`STATUS.md`) and the work log
 (`LOG.md`). Open that folder for anything to do with the revision. This tree supplies the

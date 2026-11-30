@@ -6,6 +6,12 @@
 > Prediction"), whose models use different configurations and whose code and results are in
 > `~/Developer/pedestrian-intention-temporal-validity`. See "Current status" in
 > `../CLAUDE.md`.
+>
+> **Update (2026-11-30).** The paper was accepted for publication in MDPI *Vehicles* under the
+> title "Pedestrian Crossing Prediction for Driver-Assistance Systems: Temporal Validity,
+> Sampling Bias, and Controlled Evaluation". The note above describes the version under review.
+> The accepted paper and its public code (<https://github.com/arifshekhk8/pedestrian-crossing-temporal-validity>)
+> are the reference; see "Current status" in the root `README.md`.
 
 > **Repository layout (GitHub reorg):** this doc lives in `pipeline/` alongside the
 > scripts. Run scripts from the repo root (e.g. `python pipeline/04_train_bilstm.py`).
